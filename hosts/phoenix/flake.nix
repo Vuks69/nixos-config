@@ -117,6 +117,7 @@
     kitty
     fzf
     bat
+    tldr
     bc
     btop
     screen
