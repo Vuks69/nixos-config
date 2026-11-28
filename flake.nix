@@ -7,9 +7,10 @@
     nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixpkgs-unstable";
     agenix.url = "github:ryantm/agenix";
     phrack-rss.url = "github:Vuks69/phrack-rss-go";
+    pen-bot = { url = "github:Neon-Genesis-Linux/pen-bot"; };
   };
 
-  outputs = { nixpkgs, nixos-unstable, nixpkgs-unstable, agenix, phrack-rss, ... }: {
+  outputs = { nixpkgs, nixos-unstable, nixpkgs-unstable, agenix, phrack-rss, pen-bot, ... }: {
     nixosConfigurations = {
       phoenix = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
@@ -19,6 +20,7 @@
           {
             environment.systemPackages = [ agenix.packages."x86_64-linux".default ];
           }
+          pen-bot.nixosModules.default
         ];
         specialArgs = {
           nixos-unstable = import nixos-unstable {

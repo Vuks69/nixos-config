@@ -20,7 +20,7 @@
     },
     "flakelight": {
       "inputs": {
-        "nixpkgs": "nixpkgs_3"
+        "nixpkgs": "nixpkgs_4"
       },
       "locked": {
         "lastModified": 1788802495,
@@ -102,6 +102,19 @@
     },
     "nixpkgs_3": {
       "locked": {
+        "lastModified": 1792506237,
+        "narHash": "sha256-hVMDyAXU0kxRuG3GygbZkzf5x+aBNEC0NYEJ6KwHtD4=",
+        "rev": "5adc50831c259f87faeb09ddf930d43597197473",
+        "type": "tarball",
+        "url": "https://releases.nixos.org/nixpkgs/nixpkgs-26.11pre1097770.5adc50831c25/nixexprs.tar.xz?lastModified=1792506237&rev=5adc50831c259f87faeb09ddf930d43597197473"
+      },
+      "original": {
+        "type": "tarball",
+        "url": "https://channels.nixos.org/nixpkgs-unstable/nixexprs.tar.xz"
+      }
+    },
+    "nixpkgs_4": {
+      "locked": {
         "lastModified": 1788752844,
         "narHash": "sha256-jaBxqP3GfXq5Ilyfz5wulKO7xyBUmToFxqTU+caFyus=",
         "rev": "dc5d91f840324650bac8c379428c7037a416959a",
@@ -111,6 +124,24 @@
       "original": {
         "type": "tarball",
         "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
+      }
+    },
+    "pen-bot": {
+      "inputs": {
+        "nixpkgs": "nixpkgs_3"
+      },
+      "locked": {
+        "lastModified": 1795879128,
+        "narHash": "sha256-u8pOHp2kRzoeXa1I0/lzfaejRl8yQvnjJh3vpNHUaCI=",
+        "owner": "Neon-Genesis-Linux",
+        "repo": "pen-bot",
+        "rev": "b302f513b383bebb67e25ed91fdadd596253072b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "Neon-Genesis-Linux",
+        "repo": "pen-bot",
+        "type": "github"
       }
     },
     "phrack-rss": {
@@ -137,6 +168,7 @@
         "nixos-unstable": "nixos-unstable",
         "nixpkgs": "nixpkgs_2",
         "nixpkgs-unstable": "nixpkgs-unstable",
+        "pen-bot": "pen-bot",
         "phrack-rss": "phrack-rss"
       }
     }
