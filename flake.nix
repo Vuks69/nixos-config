@@ -8,9 +8,10 @@
     agenix.url = "github:ryantm/agenix";
     phrack-rss.url = "github:Vuks69/phrack-rss-go";
     pen-bot = { url = "github:Neon-Genesis-Linux/pen-bot"; };
+    ewa-bot = { url = "github:Vuks69/Ewa-bot"; };
   };
 
-  outputs = { nixpkgs, nixos-unstable, nixpkgs-unstable, agenix, phrack-rss, pen-bot, ... }: {
+  outputs = { nixpkgs, nixos-unstable, nixpkgs-unstable, agenix, phrack-rss, pen-bot, ewa-bot, ... }: {
     nixosConfigurations = {
       phoenix = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
@@ -20,6 +21,7 @@
           {
             environment.systemPackages = [ agenix.packages."x86_64-linux".default ];
           }
+          ewa-bot.nixosModules.default
           pen-bot.nixosModules.default
         ];
         specialArgs = {
